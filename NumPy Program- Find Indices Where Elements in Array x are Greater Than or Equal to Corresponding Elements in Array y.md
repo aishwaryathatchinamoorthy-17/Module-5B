@@ -13,9 +13,26 @@ To write a Python program using **NumPy** that finds the indices where elements 
 5. **Print Indices**: Print the indices where the condition holds true.
 
 ## 🧾 Program
+```
+import numpy as np 
 
-Add code here
+a=np.array(eval(input())) 
+
+print("Given array") 
+
+print(end=" ") 
+
+print(a) 
+
+print() 
+
+print(np.sort(a,axis=0))
+```
 
 ## Output
 
+<img width="709" height="289" alt="image" src="https://github.com/user-attachments/assets/93a2f3e0-2b2e-413e-be31-05821b213c74" />
+
+
 ## Result
+Thus the python program for sorting each column in numpy has been implemented and executed successfully.
