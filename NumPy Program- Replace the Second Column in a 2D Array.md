@@ -11,9 +11,26 @@ To write a **NumPy** program that deletes the second column from a given 2D arra
 5. **Display Result**: Print the updated array with the replaced column.
 
 ## 🧾 Program
+```
+import numpy as np 
 
-Add code here
+x=eval(input()) 
+
+y=eval(input()) 
+
+l1=np.array(x) 
+
+l2=np.array(y) 
+
+print(np.where(l1>l2)) 
+
+print(np.where(l1==l2)
+```
 
 ## Output
 
+<img width="726" height="194" alt="image" src="https://github.com/user-attachments/assets/fc0b470e-9e95-4986-aad4-d7d19b0b1ae9" />
+
+
 ## Result
+Thus the python program for element wise comparison between two numpy array has been implemented and executed successfully.
